@@ -1,3 +1,4 @@
+<h1 align="center">Hi 👋, I'm VinnCyy4sec</h1>
 <h3 align="center">A passionate frontend developer from Indonesia</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vinncyy4sec&label=Profile%20views&color=0e75b6&style=flat" alt="vinncyy4sec" /> </p>
@@ -36,3 +37,4 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vinncyy4sec&show_icons=true&locale=en" alt="vinncyy4sec" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vinncyy4sec&" alt="vinncyy4sec" /></p>
+
