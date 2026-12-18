@@ -49,22 +49,6 @@
 
 <br/>
 
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VinnCyy4sec&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies" />
-</div>
-
-<br/>
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VinnCyy4sec&theme=react-dark&hide_border=true&area=true&color=ff6b9d&line=ff6b9d&point=ffffff" alt="activity graph" width="100%" />
-</div>
-
-<br/>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
