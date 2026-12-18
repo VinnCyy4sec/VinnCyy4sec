@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/a8418a06-feb6-4623-9ac6-07e1906f7176
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/VinnCyy4sec/VinnCyy4sec/main/assets/terminal.svg" alt="vinncyy4sec@github terminal card" width="100%" />
