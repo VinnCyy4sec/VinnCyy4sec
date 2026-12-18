@@ -13,6 +13,22 @@
 
 ---
 
+<h3 align="center">About Me</h3>
+
+<p align="center"><b>Hi 👋, I'm Zizzs</b><br/>A passionate frontend developer from Indonesia 🇮🇩</p>
+
+- 🔭 I'm currently working on **personal web projects**, experimenting with **JavaScript** and **TypeScript**, and exploring software development
+- 🌱 I'm currently learning **full-stack web development**, **JavaScript**, **TypeScript**, **Java**, and software engineering fundamentals
+- 👯 I'm looking to collaborate on **beginner-friendly web development** and **creative coding projects**
+- 🤝 I'm looking for help with **improving my software development skills** and learning best practices
+- 👨‍💻 All of my projects are available at [github.com/VinnCyy4sec](https://github.com/VinnCyy4sec)
+- 💬 Ask me about **HTML, CSS, JavaScript**, basic web development, and creative projects
+- 📫 How to reach me: **azizcandra@gmail.com**
+- 📄 Know about my experiences: [my portfolio](https://vinncyy4sec.github.io/my-portofolio/)
+- ⚡ Fun fact: **I enjoy turning random ideas into small coding projects**
+
+---
+
 <h3 align="center">Connect With Me</h3>
 
 <!-- EDIT: hapus tanda komentar pada ikon yang mau dipakai, lalu ganti YOUR_... dengan username kamu -->
