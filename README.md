@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=220&section=header&text=Zizzs&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Python%20%7C%20Always%20Learning&descSize=20&descAlignY=60" alt="header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=220&section=header&text=Zizzs&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Creative%20Coding%20%7C%20Always%20Learning&descSize=20&descAlignY=60" alt="header" width="100%" />
 
 <a href="https://github.com/VinnCyy4sec">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Zizzs;Web+Developer+%26+Python+Enjoyer;Building+small+things%2C+learning+big+things;One+commit+away+from+something+cool" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+Zizzs;Frontend+Developer+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Turning+random+ideas+into+small+projects;One+commit+away+from+something+cool" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -17,19 +17,23 @@
 
 ## 👾 About Me
 
-<!-- EDIT: ganti bagian dalam [ ] dengan isi kamu -->
-- 👋 Hi, I'm **Zizzs** — [student / self-taught dev / ...] from **[your city, country]**
-- 🔭 Currently working on **[project name]**
-- 🌱 Currently learning **[React / TypeScript / ...]**
-- 💬 Ask me about **[JavaScript, Python, web dev, ...]**
-- ⚡ Fun fact: **[something unique about you]**
+- 👋 Hi, I'm **Zizzs** — a passionate **frontend developer** from **Indonesia** 🇮🇩
+- 🔭 Currently working on **personal web projects**, experimenting with **JavaScript** and **TypeScript**
+- 🌱 Currently learning **full-stack web development**, **TypeScript**, **Java**, and software engineering fundamentals
+- 👯 Looking to collaborate on **beginner-friendly web development** and **creative coding projects**
+- 🤝 Looking for help with **improving my software development skills** and learning best practices
+- 💬 Ask me about **HTML, CSS, JavaScript**, basic web development, and creative projects
+- 📫 Reach me at **azizcandra@gmail.com**
+- 📄 Know more about my experiences: [my portfolio](https://vinncyy4sec.github.io/my-portofolio/)
+- ⚡ Fun fact: **I enjoy turning random ideas into small coding projects**
 
 <br/>
 
 ## 🛠️ Tech Stack
 
+<!-- EDIT: tambah/kurangi icon di bagian i=... (daftar lengkap: https://skillicons.dev) -->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,py,cs,nodejs,tailwind,git,github,linux,vscode&perline=7" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,py,cs,java,nodejs,git,github,linux,vscode&perline=7" alt="tech stack" />
 </div>
 
 <br/>
@@ -71,30 +75,33 @@
 
 ## 📌 Featured Projects
 
-<!-- EDIT: untuk nambah project, hapus tanda komentar di blok bawah lalu ganti NAMA_REPO dengan nama repo kamu -->
 <div align="center">
+  <a href="https://github.com/VinnCyy4sec/EnchantOp">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinnCyy4sec&repo=EnchantOp&theme=radical&hide_border=true" alt="EnchantOp" />
+  </a>
+  <a href="https://github.com/VinnCyy4sec/cek-kodam-rek">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinnCyy4sec&repo=cek-kodam-rek&theme=radical&hide_border=true" alt="cek-kodam-rek" />
+  </a>
+  <br/>
   <a href="https://github.com/VinnCyy4sec/my-portofolio">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinnCyy4sec&repo=my-portofolio&theme=radical&hide_border=true" alt="my-portofolio" />
   </a>
-  <!--
-  <a href="https://github.com/VinnCyy4sec/NAMA_REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinnCyy4sec&repo=NAMA_REPO&theme=radical&hide_border=true" alt="project" />
+  <a href="https://github.com/VinnCyy4sec/weblegal-novel-manga-dll">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinnCyy4sec&repo=weblegal-novel-manga-dll&theme=radical&hide_border=true" alt="weblegal-novel-manga-dll" />
   </a>
-  -->
 </div>
 
 <br/>
 
 ## 🤝 Let's Connect
 
-<!-- EDIT: ganti YOUR_... dengan link kamu, hapus badge yang tidak dipakai -->
 <div align="center">
-  <a href="https://www.youtube.com/@YOUR_CHANNEL"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="mailto:azizcandra@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://vinncyy4sec.github.io/my-portofolio/"><img src="https://img.shields.io/badge/Portfolio-FF6B9D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <!-- EDIT: hapus tanda komentar di bawah ini lalu ganti YOUR_USERNAME dengan username kamu
   <a href="https://www.instagram.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.twitch.tv/YOUR_USERNAME"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
-  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/YOUR_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  -->
 </div>
 
 <br/>
